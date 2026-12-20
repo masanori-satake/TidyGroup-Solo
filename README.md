@@ -2,7 +2,7 @@
 
 [![version](https://img.shields.io/badge/version-0.8.6-blue)](projects/app/manifest.json)
 [![Coverage](https://img.shields.io/badge/coverage-0%25-red)](https://masanori-satake.github.io/TidyGroup-Solo/coverage/)
-[![Privacy-Local Only](https://img.shields.io/badge/Privacy-Local%20Only-brightgreen)](AGENTS.md)
+[![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](https://masanori-satake.github.io/TidyGroup-Solo/privacy.html)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-orange)](projects/app/manifest.json)
 
 〜大量に蓄積し、重複したタブグループをスマートに整理・クレンジングするローカル完結型Chrome拡張機能〜
@@ -19,7 +19,7 @@ TidyGroup-Soloは、プライバシーを最優先に設計された、タブグ
 * **Smart Merge**: 重複する複数の保存済みエントリを一つに集約し、最新のURLリストとして統合。
 * **Batch Cleanup**: 中身が空、あるいは長期間更新がない「冬眠中」のグループを一括消去。
 * **Dashboard**: サイドパネルでグループの「健康状態」を可視化。
-* **完全ローカル実行**: すべてのデータはユーザーのブラウザ内に留まり、外部サーバーへの送信は一切行われません。
+* **完全ローカル実行**: 設定はユーザーのブラウザ内（`chrome.storage.local`）にのみ保存され、タブやグループのデータが外部へ送信されることはありません。ダッシュボードとサイドパネルはアイコンフォントを Google Fonts から読み込みます。詳細は[プライバシーポリシー](https://masanori-satake.github.io/TidyGroup-Solo/privacy.html)を参照してください。
 * **Vanilla JS & ゼロ依存**: 外部ライブラリを一切使用せず、軽量かつ高速に動作。
 * **Material 3 デザイン**: Google Material 3 (M3) に準拠した、直感的でモダンなUI。
 

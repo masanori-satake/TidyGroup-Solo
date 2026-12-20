@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="ja">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>プライバシーポリシー - TidyGroup-Solo</title>
+    <title>Privacy Policy / プライバシーポリシー - TidyGroup-Solo</title>
     <style>
       :root {
         --md-sys-color-primary: #386a20;
@@ -51,25 +51,218 @@
       <a href="index.html" class="logo"> TidyGroup-Solo </a>
     </header>
     <main>
-      <h1 data-i18n="privacyTitle">プライバシーポリシー</h1>
-      <section>
-        <h2>1. データの収集と利用</h2>
-        <p>
-          TidyGroup-Soloは、タブグループの情報を収集・管理しますが、これらのデータはすべて利用者のブラウザ内（chrome.storage.local等）にのみ保存されます。
-        </p>
-      </section>
-      <section>
-        <h2>2. データの送信</h2>
-        <p>
-          収集されたデータが外部サーバーに送信されることは一切ありません。本拡張機能は、完全にオフラインで動作するように設計されています。
-        </p>
-      </section>
-      <section>
-        <h2>3. サードパーティによる計測</h2>
-        <p>
-          本拡張機能および紹介用ウェブサイトでは、Google Analytics などのアクセス解析ツールや広告トラッキングなどは一切使用していません。
-        </p>
-      </section>
+      <h1>Privacy Policy / プライバシーポリシー</h1>
+      <p>
+        Extension: TidyGroup-Solo<br />
+        Last updated: 2026-12-20<br />
+        Developer: masanori-satake<br />
+        Privacy: 100% Local / 完全ローカル
+      </p>
+
+      <h2>English</h2>
+
+      <h3>1. Basic policy</h3>
+      <p>
+        The developer does not collect user data through this extension.
+        There is no telemetry, analytics, tracking, advertising, or crash
+        reporting, and there is no developer-operated server that receives
+        your data.
+      </p>
+
+      <h3>2. Data handled and where it is stored</h3>
+      <p>
+        The only data the extension stores is its own setting (the
+        stale-group threshold in days), kept in
+        <code>chrome.storage.local</code> in your browser. It is not
+        synced through <code>chrome.storage.sync</code>, and no IndexedDB
+        database is used. To analyse your tab groups, the extension reads
+        tab-group and tab information through the browser's APIs — group
+        titles and colours, and each tab's URL, group membership, and
+        last-accessed time, plus saved tab groups where the browser
+        exposes them — and holds it in memory only while the side panel
+        or dashboard is open. That information is not written to
+        extension storage. Diagnostic details assembled in memory (such
+        as browser user agent, language, and API availability) leave the
+        extension only if you explicitly copy or download the debug JSON
+        in developer mode. Settings export and import (clipboard or file)
+        likewise happen only when you press those buttons; the clipboard
+        is read only for a clipboard import you start.
+      </p>
+
+      <h3>3. External transmission</h3>
+      <p>
+        The extension sends no tab, group, or settings data anywhere: it
+        contains no <code>fetch</code>, <code>XMLHttpRequest</code>, or
+        WebSocket communication, and nothing is sent to the developer.
+        One exception concerns appearance only: the dashboard and side
+        panel load the Material Symbols icon font stylesheet from Google
+        Fonts (<code>fonts.googleapis.com</code>, with font files served
+        by Google) when those pages open. That request carries the
+        standard information any web request carries (such as your IP
+        address and browser user agent) to Google, but it includes none
+        of your tab, group, or settings data. This website uses no
+        analytics or advertising tracking either.
+      </p>
+
+      <h3>4. Permissions and why they are used</h3>
+      <ul>
+        <li>
+          <strong>sidePanel</strong>: to show the health-check panel in
+          the browser side panel.
+        </li>
+        <li>
+          <strong>tabGroups</strong>: to read, merge, ungroup, and clean
+          up your tab groups.
+        </li>
+        <li>
+          <strong>tabs</strong>: to read each tab's URL, group membership,
+          and last-accessed time for the analysis, and to move, open, or
+          close tabs when you run a merge or cleanup.
+        </li>
+        <li>
+          <strong>storage</strong>: to save the stale-group threshold
+          setting in <code>chrome.storage.local</code>.
+        </li>
+      </ul>
+
+      <h3>5. Retention and deletion</h3>
+      <p>
+        The stored setting stays in <code>chrome.storage.local</code>
+        until you uninstall the extension or clear the extension's data
+        in your browser. Because nothing is synced, there is no synced
+        copy to delete. Tab and group information held in memory is gone
+        when the panel or dashboard closes. Settings or debug JSON files
+        and clipboard contents you export are under your own control;
+        delete them yourself when you no longer need them.
+      </p>
+
+      <h3>6. Disclosure to third parties</h3>
+      <p>
+        The developer does not provide, sell, or share your data with any
+        third party. The only third-party request is the Google Fonts
+        stylesheet described in section 3, which contains none of your
+        tab, group, or settings data.
+      </p>
+
+      <h3>7. Changes to this policy</h3>
+      <p>
+        If this policy changes, the updated text will be published on this
+        page and the last-updated date above will be revised.
+      </p>
+
+      <h3>8. Contact</h3>
+      <p>
+        For questions, please use the
+        <a href="https://github.com/masanori-satake/TidyGroup-Solo/issues"
+          >GitHub repository issues</a
+        >.
+      </p>
+
+      <hr />
+
+      <h2>日本語</h2>
+
+      <h3>1. 基本方針</h3>
+      <p>
+        開発者は、本拡張機能を通じてユーザーデータを収集しません。
+        テレメトリ、アクセス解析、追跡、広告、クラッシュレポート送信は
+        一切なく、データを受け取る開発者運営のサーバーもありません。
+      </p>
+
+      <h3>2. 扱うデータと保存場所</h3>
+      <p>
+        本拡張機能が保存するのは自身の設定（放置期間の閾値、日数）だけで、
+        ブラウザ内の <code>chrome.storage.local</code> に置かれます。
+        <code>chrome.storage.sync</code> による同期は行わず、IndexedDB
+        も使用しません。タブグループの分析のため、本拡張機能は
+        ブラウザの API 経由でタブグループとタブの情報（グループの
+        タイトルと色、各タブの URL、所属グループ、最終アクセス時刻。
+        ブラウザが公開している場合は保存済みタブグループも含みます）を
+        読み取り、サイドパネルやダッシュボードを開いている間だけ
+        メモリ上に保持します。これらの情報を拡張機能のストレージへ
+        書き込むことはありません。メモリ上で組み立てる診断情報
+        （ブラウザのユーザーエージェント、言語、API の利用可否など）が
+        外へ出るのは、開発者モードで利用者が明示的にデバッグ JSON を
+        コピーまたはダウンロードしたときだけです。設定の書き出しと
+        読み込み（クリップボードまたはファイル）も、利用者がボタンを
+        押したときだけ行われ、クリップボードの読み取りは利用者が
+        始めたクリップボード読み込みのときだけです。
+      </p>
+
+      <h3>3. 外部送信</h3>
+      <p>
+        本拡張機能は、タブ、グループ、設定のいずれのデータもどこへも
+        送りません。<code>fetch</code>、<code>XMLHttpRequest</code>、
+        WebSocket による通信は含まれておらず、開発者へ送られるものも
+        ありません。例外は見た目に関するものだけです。ダッシュボードと
+        サイドパネルは、開いたときに Material Symbols アイコンフォントの
+        スタイルシートを Google Fonts
+        （<code>fonts.googleapis.com</code>。フォントファイルも Google
+        から配信されます）から読み込みます。このリクエストでは、通常の
+        Web リクエストに伴う情報（IP アドレスやブラウザの
+        ユーザーエージェントなど）が Google へ送られますが、タブ、
+        グループ、設定のデータは一切含まれません。本ウェブサイトでも
+        アクセス解析や広告トラッキングは使用していません。
+      </p>
+
+      <h3>4. 権限の利用目的</h3>
+      <ul>
+        <li>
+          <strong>sidePanel</strong>:
+          ブラウザのサイドパネルに健康診断パネルを表示するため。
+        </li>
+        <li>
+          <strong>tabGroups</strong>:
+          タブグループを読み取り、マージ、グループ解除、掃除を
+          行うため。
+        </li>
+        <li>
+          <strong>tabs</strong>:
+          分析のために各タブの URL、所属グループ、最終アクセス時刻を
+          読み取り、マージや掃除を実行したときにタブの移動、作成、
+          閉鎖を行うため。
+        </li>
+        <li>
+          <strong>storage</strong>:
+          放置期間の閾値設定を <code>chrome.storage.local</code>
+          に保存するため。
+        </li>
+      </ul>
+
+      <h3>5. 保持と削除</h3>
+      <p>
+        保存された設定は、本拡張機能をアンインストールするか、
+        ブラウザで本拡張機能のデータを消去するまで、
+        <code>chrome.storage.local</code> に残ります。同期は行わない
+        ため、同期先のコピーを消す必要はありません。メモリ上に保持した
+        タブとグループの情報は、パネルやダッシュボードを閉じると
+        消えます。書き出した設定やデバッグ JSON のファイルと
+        クリップボードの内容は利用者自身の管理下にあるため、
+        不要になったらご自身で削除してください。
+      </p>
+
+      <h3>6. 第三者提供</h3>
+      <p>
+        開発者がユーザーデータを第三者へ提供・販売・共有することは
+        ありません。第三者へのリクエストは第3節で述べた Google Fonts
+        のスタイルシートだけで、タブ、グループ、設定のデータは
+        含まれません。
+      </p>
+
+      <h3>7. ポリシーの変更</h3>
+      <p>
+        本ポリシーを変更する場合は、本ページの本文を更新し、
+        冒頭の最終更新日を改めます。
+      </p>
+
+      <h3>8. 問い合わせ</h3>
+      <p>
+        お問い合わせは、<a
+          href="https://github.com/masanori-satake/TidyGroup-Solo/issues"
+          >GitHub リポジトリの Issue</a
+        >よりお願いいたします。
+      </p>
+
       <a href="index.html" data-i18n="backToHome">ホームに戻る</a>
     </main>
     <footer>
